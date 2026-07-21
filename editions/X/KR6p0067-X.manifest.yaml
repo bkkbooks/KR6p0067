@@ -19,7 +19,7 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0067_000-X.yaml, hash: 'sha256:227f467b6b5013e606c15190ade0d4ba1d7cb9166b800db5030f2ff26479bdf3'}
+  - {seq: 0, filename: KR6p0067_000-X.yaml, hash: 'sha256:6a7b673c040723cae0fc8835b1df07222c0ee73bc0940ff4b8785af349f9764e'}
   - {seq: 1, filename: KR6p0067_001-X.yaml, hash: 'sha256:8cf9494df884f924d71e3ad5cb1411c1e17b1cd7d36b4c0eb4b4fb13d8880c3f'}
   - {seq: 2, filename: KR6p0067_002-X.yaml, hash: 'sha256:d14d83864fdf3ba9488a71ab9f0410f951c0c4d995f593a40c5e494fe80a4c06'}
   - {seq: 3, filename: KR6p0067_003-X.yaml, hash: 'sha256:3d5ca87b7201d5c94c3bd8385cb689263d6bea33e0a253916db1409c255e6a85'}
@@ -31,7 +31,7 @@ assets:
   - {seq: 9, filename: KR6p0067_009-X.yaml, hash: 'sha256:2e2eaf38af6631929caaf434044ca4f802adf07bb896a8c02c271f64f06353a1'}
   - {seq: 10, filename: KR6p0067_010-X.yaml, hash: 'sha256:2db31e273c888e0cd793d3edc1407687e0dc6007300efa3ad8d88b3837b5a5d0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0067_000-X.markers.yaml, hash: 'sha256:f139a36898750379fb58e44bd6edc571d81a048f8bdd2694cee25fdb7e98d91f'}
+  - {seq: 0, role: markers, filename: assets/KR6p0067_000-X.markers.yaml, hash: 'sha256:fb4197bba4efa6e4718081ba1f8ee197a15a57d72b86084123391708d8a9bc0b'}
   - {seq: 1, role: markers, filename: assets/KR6p0067_001-X.markers.yaml, hash: 'sha256:efbe149ff3833ced8f502e8e96daefb5d506a6493d109e2e30682313cfb626e8'}
   - {seq: 2, role: markers, filename: assets/KR6p0067_002-X.markers.yaml, hash: 'sha256:0fa4948f03a819c59f3a65c4421af54c7bfdaac1504a4dd23fee12d68085d849'}
   - {seq: 3, role: markers, filename: assets/KR6p0067_003-X.markers.yaml, hash: 'sha256:a9bb66807ac4269d429189e01fbf098b38344ccd73da9d71dd488ab141910426'}
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0067_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1164-A 靈峰蕅益大師選定淨土十要重刻序
@@ -57,7 +57,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0067_X_000-mulu-2
     span:
-    - front
+    - body
     - 2311
     - 2311
   label: 靈峰蕅益大師選定淨土十要總目
@@ -4083,4 +4083,4 @@ table_of_contents:
   label: No. 1164-13e 舊䟦
   type: mulu
   level: 1
-hash: sha256:4bf4d4956bf2d8ac11d92a43f0d96380320b5e241b673faaf8f7e8f67bd14a9e
+hash: sha256:a695248016d3ef437e165c32bc25470cc1e48815e16cb4326d8d010be03003c2

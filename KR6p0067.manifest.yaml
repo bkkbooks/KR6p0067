@@ -21,7 +21,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0067_000.yaml, hash: 'sha256:b52e0a02783f8e173a773770b6f414982f7832dff68dc6f32e3cde6615bb8c53'}
+  - {seq: 0, filename: KR6p0067_000.yaml, hash: 'sha256:ab0eabd9796a852cc9cc50b26223608c2a8ea7fadafbfade054cd529333f996a'}
   - {seq: 1, filename: KR6p0067_001.yaml, hash: 'sha256:1bf3eae6a27d2b480366baea32a3a042a4c0d42acc23ec7378c9c4311a0f8a7d'}
   - {seq: 2, filename: KR6p0067_002.yaml, hash: 'sha256:2b375c1a21dc15dd3d80f014a152f31371548b7466ab9f4c58dadc820ad0603e'}
   - {seq: 3, filename: KR6p0067_003.yaml, hash: 'sha256:117988f3b825e0e81576d81a906861d5a1942d8bc0ac191f3a7383793eb17555'}
@@ -33,7 +33,7 @@ assets:
   - {seq: 9, filename: KR6p0067_009.yaml, hash: 'sha256:ae2ede75e1ff8ebb41280f67985bc305bb15bb93c51e47e1db6488cdc2913a49'}
   - {seq: 10, filename: KR6p0067_010.yaml, hash: 'sha256:b4f2fa8b4bb53dd2769fa166bb4095258c787017ed7e1600d9fbcfc03e09a830'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0067_000.markers.yaml, hash: 'sha256:d53625b8dde5f85ba67282bd77c61f6ec7629ce5dd6c6de82ed2c6b89dd48618'}
+  - {seq: 0, role: markers, filename: assets/KR6p0067_000.markers.yaml, hash: 'sha256:fccbfad4b90e71e4a30fde17d4fff3664f8a6c4c2d2519af34070e1cf9389e7a'}
   - {seq: 1, role: markers, filename: assets/KR6p0067_001.markers.yaml, hash: 'sha256:f59d91ad62c13d7b4a826b03be82ebc3380a7da79f21d2e754dab325c8aebbb2'}
   - {seq: 2, role: markers, filename: assets/KR6p0067_002.markers.yaml, hash: 'sha256:db682fa3a7296542597bf56177d0eb4c6d57816c3a467aa47f662a2965af45ff'}
   - {seq: 3, role: markers, filename: assets/KR6p0067_003.markers.yaml, hash: 'sha256:ec3c07f51602a45238ca0b1a4f96ff637d65d107c42c40745a96a416c02b6202'}
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0067_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1164-A 靈峰蕅益大師選定淨土十要重刻序
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0067_X_000-mulu-2
     span:
-    - front
+    - body
     - 2311
     - 2311
   label: 靈峰蕅益大師選定淨土十要總目
@@ -4085,7 +4085,7 @@ table_of_contents:
   label: No. 1164-13e 舊䟦
   type: mulu
   level: 1
-hash: sha256:768156a68dfa59a6a1fd92dcf400c7f2c220f2a7fa883b25f629052e4f60371a
+hash: sha256:fac0319f90fdc7b2290f1c1b119cb9ec5a9bcfbe30935968d8f72d2fa9a8cb7a
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
